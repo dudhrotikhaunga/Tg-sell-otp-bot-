@@ -23,25 +23,25 @@ from telethon.tl.functions.channels import GetParticipantRequest
 from telethon.tl.functions.account import GetPasswordRequest
 
 # ================= CONFIGURATION =================
-API_ID = ""
-API_HASH = ""
-BOT_TOKEN = ":AAEQF4g0IxHNp0mGyKjvBtqjOtdhKYZiHG8"
+API_ID = "31531102"
+API_HASH = "c30417fc2763180509f35a3f23dfbca2"
+BOT_TOKEN = ":9274337846:AAFV-Yc2jTJkLD7gytgy0UbrwtUDvqDpcyQ"
 ADMIN_ID = 8840571320
 
 # CHANNELS
-LOG_CHANNEL_ID = -1004270005810
+LOG_CHANNEL_ID = -1005618937296
 CHECK_CHANNELS = [
-    "@thewhitecarder"
+    "@idsellingbotchannel"
 ]
 JOIN_URLS = [
-    "https://t.me/thewhitecarder"
+    "https://t.me/idsellingbotchannel"
 ]
 # LINKS & MEDIA
-TERMS_URL = "https://tg-store-t-c.vercel.app"
+TERMS_URL = ""
 
 # UPI API DETAILS (RedoxNG)
-UPI_MID = " "
-UPI_ID = "@fam"
+UPI_MID = "Neha"
+UPI_ID = "nehagirl@fam"
 
 OTP_REGEX = r"\b\d{4,8}\b"
 AUTO_CANCEL_SECONDS = 600
